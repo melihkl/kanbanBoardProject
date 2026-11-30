@@ -9,7 +9,7 @@
     "build" :"electron-packager . --asar --platform=win32 --icon=assets/icons.png"
   },
   "devDependencies": {
-    "electron": "^39.8.5",
+    "electron": "^42.11.16",
     "electron-packager": "^17.1.2"
   }
 }
